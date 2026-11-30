@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <rect width="800" height="1200" fill="#f8f8fa"/>
+  <rect x="40" y="40" width="720" height="320" fill="#111118" stroke="#111118" stroke-width="6"/>
+  <text x="400" y="160" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#ffffff" text-anchor="middle">¡BIENVENIDO AL VISOR!</text>
+  <text x="400" y="220" font-family="Inter, sans-serif" font-size="24" fill="#f43f5e" text-anchor="middle">Página 1 de 3 — Prueba de lectura</text>
+  <text x="400" y="280" font-family="Inter, sans-serif" font-size="19" fill="#d4d4d8" text-anchor="middle">Toca el centro de la pantalla para mostrar u ocultar los menús</text>
+
+  <rect x="40" y="390" width="345" height="360" fill="#ffffff" stroke="#111118" stroke-width="6"/>
+  <text x="212" y="470" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#111118" text-anchor="middle">MODO CASCADA</text>
+  <text x="212" y="530" font-family="Inter, sans-serif" font-size="19" fill="#3f3f46" text-anchor="middle">Ideal para móvil y</text>
+  <text x="212" y="560" font-family="Inter, sans-serif" font-size="19" fill="#3f3f46" text-anchor="middle">lectura continua</text>
+  <text x="212" y="590" font-family="Inter, sans-serif" font-size="19" fill="#3f3f46" text-anchor="middle">hacia abajo.</text>
+
+  <rect x="415" y="390" width="345" height="360" fill="#ffffff" stroke="#111118" stroke-width="6"/>
+  <text x="587" y="470" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#111118" text-anchor="middle">MODO MANGA</text>
+  <text x="587" y="530" font-family="Inter, sans-serif" font-size="19" fill="#3f3f46" text-anchor="middle">Derecha → Izquierda</text>
+  <text x="587" y="560" font-family="Inter, sans-serif" font-size="19" fill="#3f3f46" text-anchor="middle">Toca los bordes o usa</text>
+  <text x="587" y="590" font-family="Inter, sans-serif" font-size="19" fill="#3f3f46" text-anchor="middle">las flechas del teclado.</text>
+
+  <rect x="40" y="780" width="720" height="360" fill="#181822" stroke="#111118" stroke-width="6"/>
+  <text x="400" y="920" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">PROGRESO AUTOMÁTICO</text>
+  <text x="400" y="975" font-family="Inter, sans-serif" font-size="20" fill="#a1a1aa" text-anchor="middle">El lector recuerda el capítulo y página exacta</text>
+  <text x="400" y="1008" font-family="Inter, sans-serif" font-size="20" fill="#a1a1aa" text-anchor="middle">donde lo dejaste al cerrar el navegador.</text>
+</svg>

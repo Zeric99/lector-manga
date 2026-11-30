@@ -1,0 +1,8 @@
+{
+  "title": "Guía de Lectura (Demo)",
+  "author": "KomaReader",
+  "description": "Capítulo de prueba con estilo manga para probar los modos de lectura (Cascada, Derecha a Izquierda, Izquierda a Derecha), zoom, pantalla completa y guardado de progreso. Puedes borrar esta carpeta cuando añadas tus mangas.",
+  "genres": ["Guía", "Demo", "Tutorial"],
+  "status": "Completado",
+  "language": "Español"
+}
