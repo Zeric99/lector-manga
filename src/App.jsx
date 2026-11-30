@@ -5,8 +5,11 @@ import MangaDetailView from './components/MangaDetailView';
 import ReaderView from './components/ReaderView';
 import {
   loadAllProgress,
+  loadFavorites,
   loadSettings,
   saveSettings,
+  toggleChapterReadStatus,
+  toggleFavoriteManga,
 } from './utils/storage';
 import { loadLocalFilesAsManga } from './utils/archiveLoader';
 
@@ -14,6 +17,7 @@ export default function App() {
   const [mangas, setMangas] = useState([]);
   const [loadingCatalog, setLoadingCatalog] = useState(true);
   const [progressMap, setProgressMap] = useState(() => loadAllProgress());
+  const [favorites, setFavorites] = useState(() => loadFavorites());
   const [settings, setSettings] = useState(() => loadSettings());
 
   // Navigation state: 'library' | 'detail' | 'reader'
@@ -45,6 +49,14 @@ export default function App() {
 
   const refreshProgress = useCallback(() => {
     setProgressMap(loadAllProgress());
+  }, []);
+
+  const handleToggleFavorite = useCallback((mangaId) => {
+    setFavorites(toggleFavoriteManga(mangaId));
+  }, []);
+
+  const handleToggleChapterRead = useCallback((mangaId, chapterId) => {
+    setProgressMap(toggleChapterReadStatus(mangaId, chapterId));
   }, []);
 
   const handleUpdateSettings = useCallback((partial) => {
@@ -141,6 +153,9 @@ export default function App() {
       <MangaDetailView
         manga={activeManga}
         progress={progressMap[activeManga.id]}
+        isFavorite={favorites.includes(activeManga.id)}
+        onToggleFavorite={handleToggleFavorite}
+        onToggleChapterRead={handleToggleChapterRead}
         onBack={() => setView('library')}
         onReadChapter={(chapterIdx, startPage) =>
           handleReadChapter(activeManga, chapterIdx, startPage)
@@ -153,6 +168,8 @@ export default function App() {
     <LibraryView
       mangas={mangas}
       progressMap={progressMap}
+      favorites={favorites}
+      onToggleFavorite={handleToggleFavorite}
       onSelectManga={handleSelectManga}
       onContinueReading={handleReadChapter}
       onOpenLocalFiles={handleOpenLocalFiles}

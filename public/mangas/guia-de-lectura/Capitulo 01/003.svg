@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
-  <rect width="800" height="1200" fill="#111118"/>
-  <rect x="40" y="40" width="720" height="1120" fill="none" stroke="#f43f5e" stroke-width="6"/>
-  <text x="400" y="420" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#ffffff" text-anchor="middle">FIN DEL CAPÍTULO</text>
-  <text x="400" y="490" font-family="Inter, sans-serif" font-size="24" fill="#f43f5e" text-anchor="middle">Página 3 de 3</text>
-  <text x="400" y="610" font-family="Inter, sans-serif" font-size="22" fill="#d4d4d8" text-anchor="middle">¡Todo listo para añadir tus primeros mangas reales!</text>
-  <text x="400" y="660" font-family="Inter, sans-serif" font-size="19" fill="#a1a1aa" text-anchor="middle">Carpeta: public/mangas/&lt;nombre-manga&gt;/&lt;capitulo&gt;/</text>
-</svg>

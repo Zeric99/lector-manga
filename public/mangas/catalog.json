@@ -1,35 +1,7 @@
 {
-  "generatedAt": "2026-11-30T16:20:04.330Z",
-  "totalMangas": 2,
+  "generatedAt": "2026-11-30T18:01:32.025Z",
+  "totalMangas": 1,
   "mangas": [
-    {
-      "id": "guia-de-lectura",
-      "title": "Guía de Lectura (Demo)",
-      "author": "Pushito Manga",
-      "description": "Capítulo de prueba con estilo manga para probar los modos de lectura (Cascada, Derecha a Izquierda, Izquierda a Derecha), zoom, pantalla completa y guardado de progreso. Puedes borrar esta carpeta cuando añadas tus mangas.",
-      "genres": [
-        "Guía",
-        "Demo",
-        "Tutorial"
-      ],
-      "status": "Completado",
-      "language": "Español",
-      "cover": "mangas/guia-de-lectura/cover.svg",
-      "chapterCount": 1,
-      "chapters": [
-        {
-          "id": "Capitulo 01",
-          "title": "Capitulo 01",
-          "type": "images",
-          "pageCount": 3,
-          "pages": [
-            "mangas/guia-de-lectura/Capitulo%2001/001.svg",
-            "mangas/guia-de-lectura/Capitulo%2001/002.svg",
-            "mangas/guia-de-lectura/Capitulo%2001/003.svg"
-          ]
-        }
-      ]
-    },
     {
       "id": "one-piece",
       "title": "One Piece",

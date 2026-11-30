@@ -11,6 +11,7 @@ import {
   AlertCircle,
   ScrollText,
   BookOpen,
+  Sun,
 } from 'lucide-react';
 import { loadArchiveUrlPages } from '../utils/archiveLoader';
 import { saveReadingProgress } from '../utils/storage';
@@ -299,13 +300,19 @@ export default function ReaderView({
     }
   };
 
-  // Compute image style based on settings
+  // Compute image style based on settings (including night brightness dimmer)
   const getImageStyle = () => {
+    const brightnessFilter =
+      settings.brightness && settings.brightness < 100
+        ? `brightness(${settings.brightness}%)`
+        : undefined;
+
     if (settings.mode === 'cascade') {
       const maxWidthPx = Math.round((860 * settings.zoom) / 100);
       return {
         width: '100%',
         maxWidth: `${maxWidthPx}px`,
+        filter: brightnessFilter,
       };
     }
 
@@ -316,6 +323,7 @@ export default function ReaderView({
         width: 'auto',
         height: 'auto',
         objectFit: 'contain',
+        filter: brightnessFilter,
       };
     }
 
@@ -323,6 +331,7 @@ export default function ReaderView({
       return {
         width: 'auto',
         maxWidth: 'none',
+        filter: brightnessFilter,
       };
     }
 
@@ -332,8 +341,12 @@ export default function ReaderView({
       width: '100%',
       maxWidth: `${maxWidthPx}px`,
       height: 'auto',
+      filter: brightnessFilter,
     };
   };
+
+  const progressPercent =
+    pages.length > 0 ? Math.round(((currentPage + 1) / pages.length) * 100) : 0;
 
   const bgClass = BG_CLASSES[settings.bg] || BG_CLASSES.oled;
 
@@ -508,14 +521,22 @@ export default function ReaderView({
         </div>
       )}
 
-      {/* Subtle floating page badge when HUD is hidden */}
+      {/* Subtle floating page badge & progress bar when HUD is hidden */}
       {!showHud && !loading && pages.length > 0 && (
-        <div
-          className="fixed bottom-3 right-3 z-30 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/10 text-[11px] font-bold text-zinc-300 pointer-events-none"
-          style={{ marginBottom: 'env(safe-area-inset-bottom, 0px)' }}
-        >
-          {currentPage + 1} / {pages.length}
-        </div>
+        <>
+          <div
+            className="fixed bottom-3 right-3 z-30 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/10 text-[11px] font-bold text-zinc-300 pointer-events-none"
+            style={{ marginBottom: 'env(safe-area-inset-bottom, 0px)' }}
+          >
+            {currentPage + 1} / {pages.length}
+          </div>
+          <div className="fixed bottom-0 inset-x-0 z-30 h-[2px] bg-white/10 pointer-events-none">
+            <div
+              className="h-full bg-rose-500 transition-all duration-200"
+              style={{ width: `${progressPercent}%` }}
+            />
+          </div>
+        </>
       )}
 
       {/* Bottom Floating Bar */}
@@ -722,6 +743,30 @@ export default function ReaderView({
                 </button>
               </div>
             )}
+
+            {/* Night reading brightness dimmer */}
+            <div className="space-y-1.5">
+              <div className="flex items-center justify-between">
+                <label className="text-xs font-bold uppercase tracking-wider text-zinc-400 inline-flex items-center gap-1.5">
+                  <Sun className="w-3.5 h-3.5 text-rose-400" />
+                  Brillo (lectura nocturna)
+                </label>
+                <span className="text-xs font-bold text-rose-400">
+                  {settings.brightness ?? 100}%
+                </span>
+              </div>
+              <input
+                type="range"
+                min={35}
+                max={100}
+                step={5}
+                value={settings.brightness ?? 100}
+                onChange={(e) =>
+                  onUpdateSettings({ brightness: Number(e.target.value) })
+                }
+                className="reader-range w-full"
+              />
+            </div>
 
             {/* Background color */}
             <div className="space-y-2">
