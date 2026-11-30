@@ -42,6 +42,8 @@ export default function ReaderView({
 
   const pageRefs = useRef([]);
   const createdBlobUrlsRef = useRef([]);
+  const lastScrollYRef = useRef(0);
+  const touchStartRef = useRef(null);
 
   const hasPrevChapter = chapterIndex > 0;
   const hasNextChapter = chapterIndex < manga.chapters.length - 1;
@@ -100,6 +102,22 @@ export default function ReaderView({
       onProgressSaved?.();
     }
   }, [manga.id, chapter.id, currentPage, pages.length, loading, onProgressSaved]);
+
+  // Auto-hide HUD on scroll down in cascade mode (mobile reading ergonomics)
+  useEffect(() => {
+    if (settings.mode !== 'cascade') return;
+
+    const handleScroll = () => {
+      const y = window.scrollY;
+      if (y > 60 && y - lastScrollYRef.current > 24) {
+        setShowHud(false);
+      }
+      lastScrollYRef.current = y;
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, [settings.mode]);
 
   // Prefetch next 3 pages in paged modes
   useEffect(() => {
@@ -237,14 +255,44 @@ export default function ReaderView({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [settings.mode, goNextPage, goPrevPage, toggleFullscreen, showSettings, onExit]);
 
+  // Touch swipe handlers for mobile paged reading (ignores pinch-to-zoom)
+  const handleTouchStart = (e) => {
+    if (e.touches.length !== 1) {
+      touchStartRef.current = null;
+      return;
+    }
+    const t = e.touches[0];
+    touchStartRef.current = { x: t.clientX, y: t.clientY, time: Date.now() };
+  };
+
+  const handleTouchEnd = (e) => {
+    if (!touchStartRef.current || e.changedTouches.length !== 1) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - touchStartRef.current.x;
+    const dy = t.clientY - touchStartRef.current.y;
+    const dt = Date.now() - touchStartRef.current.time;
+    touchStartRef.current = null;
+
+    // Horizontal swipe threshold: > 48px, mostly horizontal, < 500ms
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4 && dt < 500) {
+      if (dx > 0) {
+        // Swiped right
+        settings.mode === 'rtl' ? goNextPage() : goPrevPage();
+      } else {
+        // Swiped left
+        settings.mode === 'rtl' ? goPrevPage() : goNextPage();
+      }
+    }
+  };
+
   // Tap zone handler for paged modes
   const handlePagedClick = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
     const relX = (e.clientX - rect.left) / rect.width;
 
-    if (relX < 0.3) {
+    if (relX < 0.28) {
       settings.mode === 'rtl' ? goNextPage() : goPrevPage();
-    } else if (relX > 0.7) {
+    } else if (relX > 0.72) {
       settings.mode === 'rtl' ? goPrevPage() : goNextPage();
     } else {
       setShowHud((v) => !v);
@@ -263,7 +311,7 @@ export default function ReaderView({
 
     if (settings.fit === 'screen') {
       return {
-        maxHeight: '100vh',
+        maxHeight: '100dvh',
         maxWidth: '100vw',
         width: 'auto',
         height: 'auto',
@@ -290,95 +338,97 @@ export default function ReaderView({
   const bgClass = BG_CLASSES[settings.bg] || BG_CLASSES.oled;
 
   return (
-    <div className={`min-h-screen ${bgClass} text-zinc-100 select-none relative`}>
+    <div className={`min-h-[100dvh] ${bgClass} text-zinc-100 select-none relative`}>
       {/* Top Floating Bar */}
       <header
         className={`fixed top-0 inset-x-0 z-40 transition-transform duration-200 ${
           showHud ? 'translate-y-0' : '-translate-y-full'
         }`}
       >
-        <div className="bg-obsidian-950/90 backdrop-blur-xl border-b border-white/10 px-3 sm:px-5 h-14 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 min-w-0">
-            <button
-              onClick={onExit}
-              className="p-2 rounded-xl hover:bg-white/10 text-zinc-200 transition shrink-0"
-              title="Salir del lector"
-            >
-              <ArrowLeft className="w-5 h-5" />
-            </button>
-            <div className="min-w-0">
-              <p className="text-xs sm:text-sm font-bold text-white truncate">
-                {manga.title}
-              </p>
-              <p className="text-[11px] text-zinc-400 truncate">
-                {chapter.title}
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            {manga.chapters.length > 1 && (
-              <select
-                value={chapterIndex}
-                onChange={(e) => onChangeChapter(Number(e.target.value), 0)}
-                className="hidden md:block max-w-[200px] px-2.5 py-1.5 rounded-lg bg-obsidian-800 border border-white/10 text-xs font-medium text-zinc-100 focus:outline-none focus:border-rose-500"
+        <div className="bg-obsidian-950/92 backdrop-blur-xl border-b border-white/10 safe-pt">
+          <div className="px-2.5 sm:px-5 h-14 flex items-center justify-between gap-2">
+            <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0">
+              <button
+                onClick={onExit}
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl hover:bg-white/10 active:bg-white/15 text-zinc-200 transition shrink-0"
+                title="Salir del lector"
               >
-                {manga.chapters.map((ch, idx) => (
-                  <option key={ch.id} value={idx}>
-                    {ch.title}
-                  </option>
-                ))}
-              </select>
-            )}
+                <ArrowLeft className="w-5 h-5" />
+              </button>
+              <div className="min-w-0">
+                <p className="text-xs sm:text-sm font-bold text-white truncate">
+                  {manga.title}
+                </p>
+                <p className="text-[11px] text-zinc-400 truncate">
+                  {chapter.title}
+                </p>
+              </div>
+            </div>
 
-            <button
-              onClick={() => setShowSettings(true)}
-              className="p-2 rounded-xl hover:bg-white/10 text-zinc-200 transition"
-              title="Ajustes del lector"
-            >
-              <Settings className="w-5 h-5" />
-            </button>
-
-            <button
-              onClick={toggleFullscreen}
-              className="p-2 rounded-xl hover:bg-white/10 text-zinc-200 transition"
-              title="Pantalla completa (F)"
-            >
-              {isFullscreen ? (
-                <Minimize2 className="w-5 h-5" />
-              ) : (
-                <Maximize2 className="w-5 h-5" />
+            <div className="flex items-center gap-1 sm:gap-2 shrink-0">
+              {manga.chapters.length > 1 && (
+                <select
+                  value={chapterIndex}
+                  onChange={(e) => onChangeChapter(Number(e.target.value), 0)}
+                  className="hidden md:block max-w-[200px] px-2.5 py-1.5 rounded-lg bg-obsidian-800 border border-white/10 text-xs font-medium text-zinc-100 focus:outline-none focus:border-rose-500"
+                >
+                  {manga.chapters.map((ch, idx) => (
+                    <option key={ch.id} value={idx}>
+                      {ch.title}
+                    </option>
+                  ))}
+                </select>
               )}
-            </button>
+
+              <button
+                onClick={() => setShowSettings(true)}
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl hover:bg-white/10 active:bg-white/15 text-zinc-200 transition"
+                title="Ajustes del lector"
+              >
+                <Settings className="w-5 h-5" />
+              </button>
+
+              <button
+                onClick={toggleFullscreen}
+                className="hidden sm:flex min-w-[44px] min-h-[44px] items-center justify-center rounded-xl hover:bg-white/10 active:bg-white/15 text-zinc-200 transition"
+                title="Pantalla completa (F)"
+              >
+                {isFullscreen ? (
+                  <Minimize2 className="w-5 h-5" />
+                ) : (
+                  <Maximize2 className="w-5 h-5" />
+                )}
+              </button>
+            </div>
           </div>
         </div>
       </header>
 
       {/* Main Content Area */}
       {loading ? (
-        <div className="min-h-screen flex flex-col items-center justify-center gap-3 p-6">
+        <div className="min-h-[100dvh] flex flex-col items-center justify-center gap-3 p-6">
           <Loader2 className="w-10 h-10 text-rose-500 animate-spin" />
           <p className="text-sm font-medium text-zinc-400">
             Cargando páginas del capítulo...
           </p>
         </div>
       ) : error ? (
-        <div className="min-h-screen flex flex-col items-center justify-center gap-4 p-6 text-center">
+        <div className="min-h-[100dvh] flex flex-col items-center justify-center gap-4 p-6 text-center">
           <AlertCircle className="w-12 h-12 text-rose-500" />
           <h3 className="text-lg font-bold text-white">Error al cargar</h3>
           <p className="text-sm text-zinc-400 max-w-md">{error}</p>
           <button
             onClick={onExit}
-            className="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-sm font-bold text-white transition"
+            className="px-5 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-sm font-bold text-white transition"
           >
             Volver
           </button>
         </div>
       ) : settings.mode === 'cascade' ? (
-        /* CASCADE / WEBTOON MODE */
+        /* CASCADE / WEBTOON MODE (Edge-to-edge on mobile) */
         <div
-          className={`flex flex-col items-center pt-14 pb-28 ${
-            settings.gap ? 'gap-2 sm:gap-3' : 'gap-0'
+          className={`flex flex-col items-center pb-28 ${
+            settings.gap ? 'gap-1.5 sm:gap-3' : 'gap-0'
           }`}
           onClick={() => setShowHud((v) => !v)}
         >
@@ -397,7 +447,7 @@ export default function ReaderView({
                 loading={idx < 3 ? 'eager' : 'lazy'}
                 decoding="async"
                 style={getImageStyle()}
-                className="block shadow-2xl"
+                className="block"
               />
             </div>
           ))}
@@ -411,11 +461,11 @@ export default function ReaderView({
               <p className="text-xs font-bold uppercase tracking-wider text-rose-400">
                 Fin de {chapter.title}
               </p>
-              <div className="flex flex-wrap items-center justify-center gap-3">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
                 {hasPrevChapter && (
                   <button
                     onClick={() => onChangeChapter(chapterIndex - 1, 0)}
-                    className="px-4 py-2.5 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-white/10 text-sm font-semibold text-zinc-200 transition"
+                    className="px-4 py-3 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-white/10 text-sm font-semibold text-zinc-200 transition active:scale-95"
                   >
                     ← Capítulo anterior
                   </button>
@@ -423,14 +473,14 @@ export default function ReaderView({
                 {hasNextChapter ? (
                   <button
                     onClick={() => onChangeChapter(chapterIndex + 1, 0)}
-                    className="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-sm font-bold text-white shadow-lg shadow-rose-600/25 transition"
+                    className="px-5 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-sm font-bold text-white shadow-lg shadow-rose-600/25 transition active:scale-95"
                   >
                     Siguiente capítulo →
                   </button>
                 ) : (
                   <button
                     onClick={onExit}
-                    className="px-5 py-2.5 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 text-sm font-bold text-white transition"
+                    className="px-5 py-3 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 text-sm font-bold text-white transition active:scale-95"
                   >
                     Volver a la ficha del manga
                   </button>
@@ -440,17 +490,19 @@ export default function ReaderView({
           </div>
         </div>
       ) : (
-        /* PAGED MODE (RTL Manga / LTR Comic) */
+        /* PAGED MODE (RTL Manga / LTR Comic) with Swipe + Tap Zones */
         <div
-          className="min-h-screen w-full flex items-center justify-center cursor-pointer overflow-auto"
+          className="min-h-[100dvh] w-full flex items-center justify-center cursor-pointer overflow-auto"
           onClick={handlePagedClick}
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
         >
           {pages[currentPage] && (
             <img
               src={pages[currentPage]}
               alt={`Página ${currentPage + 1}`}
               style={getImageStyle()}
-              className="block mx-auto shadow-2xl"
+              className="block mx-auto"
             />
           )}
         </div>
@@ -458,7 +510,10 @@ export default function ReaderView({
 
       {/* Subtle floating page badge when HUD is hidden */}
       {!showHud && !loading && pages.length > 0 && (
-        <div className="fixed bottom-3 right-3 z-30 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/10 text-[11px] font-bold text-zinc-300 pointer-events-none">
+        <div
+          className="fixed bottom-3 right-3 z-30 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/10 text-[11px] font-bold text-zinc-300 pointer-events-none"
+          style={{ marginBottom: 'env(safe-area-inset-bottom, 0px)' }}
+        >
           {currentPage + 1} / {pages.length}
         </div>
       )}
@@ -469,14 +524,14 @@ export default function ReaderView({
           showHud ? 'translate-y-0' : 'translate-y-full'
         }`}
       >
-        <div className="bg-obsidian-950/90 backdrop-blur-xl border-t border-white/10 px-3 sm:px-6 py-3">
-          <div className="max-w-4xl mx-auto flex items-center gap-3 sm:gap-4">
+        <div className="bg-obsidian-950/92 backdrop-blur-xl border-t border-white/10 px-3 sm:px-6 pt-2.5 pb-3 safe-pb">
+          <div className="max-w-4xl mx-auto flex items-center gap-2.5 sm:gap-4">
             <button
               onClick={() =>
                 hasPrevChapter && onChangeChapter(chapterIndex - 1, 0)
               }
               disabled={!hasPrevChapter}
-              className="p-2 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 disabled:opacity-30 text-zinc-200 transition shrink-0"
+              className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl bg-obsidian-800 hover:bg-obsidian-700 active:scale-95 disabled:opacity-30 text-zinc-200 transition shrink-0"
               title="Capítulo anterior"
             >
               <ChevronLeft className="w-5 h-5" />
@@ -502,7 +557,7 @@ export default function ReaderView({
                 hasNextChapter && onChangeChapter(chapterIndex + 1, 0)
               }
               disabled={!hasNextChapter}
-              className="p-2 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 disabled:opacity-30 text-zinc-200 transition shrink-0"
+              className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl bg-obsidian-800 hover:bg-obsidian-700 active:scale-95 disabled:opacity-30 text-zinc-200 transition shrink-0"
               title="Siguiente capítulo"
             >
               <ChevronRight className="w-5 h-5" />
@@ -511,30 +566,33 @@ export default function ReaderView({
         </div>
       </footer>
 
-      {/* Settings Drawer */}
+      {/* Mobile Bottom Sheet / Desktop Right Drawer for Settings */}
       {showSettings && (
         <div
-          className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex justify-end"
+          className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-end sm:items-stretch sm:justify-end"
           onClick={() => setShowSettings(false)}
         >
           <div
-            className="w-full max-w-sm bg-obsidian-900 border-l border-white/10 h-full overflow-y-auto p-6 space-y-6 shadow-2xl"
+            className="w-full sm:max-w-sm bg-obsidian-900 border-t sm:border-t-0 sm:border-l border-white/10 rounded-t-3xl sm:rounded-none max-h-[85dvh] sm:max-h-full sm:h-full overflow-y-auto px-5 pt-3 pb-8 sm:p-6 safe-pb space-y-5 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
+            {/* Mobile drag handle indicator */}
+            <div className="w-10 h-1.5 rounded-full bg-zinc-700 mx-auto sm:hidden" />
+
             <div className="flex items-center justify-between">
               <h3 className="text-lg font-bold text-white">
                 Ajustes de lectura
               </h3>
               <button
                 onClick={() => setShowSettings(false)}
-                className="p-1.5 rounded-lg hover:bg-white/10 text-zinc-400 hover:text-white transition"
+                className="min-w-[40px] min-h-[40px] flex items-center justify-center rounded-xl hover:bg-white/10 text-zinc-400 hover:text-white transition"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
             {/* Reading Mode */}
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               <label className="text-xs font-bold uppercase tracking-wider text-zinc-400">
                 Modo de lectura
               </label>
@@ -549,13 +607,13 @@ export default function ReaderView({
                   {
                     id: 'rtl',
                     label: 'Manga (Derecha → Izquierda)',
-                    desc: 'Paginado tradicional japonés',
+                    desc: 'Desliza o toca los bordes',
                     icon: BookOpen,
                   },
                   {
                     id: 'ltr',
                     label: 'Cómic (Izquierda → Derecha)',
-                    desc: 'Paginado occidental',
+                    desc: 'Paginado occidental con gestos',
                     icon: BookOpen,
                   },
                 ].map((opt) => {
@@ -565,7 +623,7 @@ export default function ReaderView({
                     <button
                       key={opt.id}
                       onClick={() => onUpdateSettings({ mode: opt.id })}
-                      className={`flex items-center gap-3 p-3 rounded-xl border text-left transition ${
+                      className={`flex items-center gap-3 p-3.5 min-h-[54px] rounded-xl border text-left transition active:scale-[0.99] ${
                         active
                           ? 'bg-rose-500/15 border-rose-500 text-white'
                           : 'bg-obsidian-800/70 border-white/5 text-zinc-300 hover:border-white/15'
@@ -588,7 +646,7 @@ export default function ReaderView({
 
             {/* Image Fit (only for paged modes) */}
             {settings.mode !== 'cascade' && (
-              <div className="space-y-2.5">
+              <div className="space-y-2">
                 <label className="text-xs font-bold uppercase tracking-wider text-zinc-400">
                   Ajuste de imagen
                 </label>
@@ -601,7 +659,7 @@ export default function ReaderView({
                     <button
                       key={opt.id}
                       onClick={() => onUpdateSettings({ fit: opt.id })}
-                      className={`py-2 px-2 rounded-xl border text-xs font-semibold transition ${
+                      className={`py-2.5 px-2 min-h-[44px] rounded-xl border text-xs font-semibold transition ${
                         settings.fit === opt.id
                           ? 'bg-rose-500/15 border-rose-500 text-white'
                           : 'bg-obsidian-800/70 border-white/5 text-zinc-300 hover:border-white/15'
@@ -616,7 +674,7 @@ export default function ReaderView({
 
             {/* Zoom */}
             {(settings.mode === 'cascade' || settings.fit === 'width') && (
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 <div className="flex items-center justify-between">
                   <label className="text-xs font-bold uppercase tracking-wider text-zinc-400">
                     Tamaño / Zoom
@@ -641,7 +699,7 @@ export default function ReaderView({
 
             {/* Cascade gap toggle */}
             {settings.mode === 'cascade' && (
-              <div className="flex items-center justify-between py-2">
+              <div className="flex items-center justify-between py-1">
                 <div>
                   <p className="text-sm font-semibold text-zinc-200">
                     Separación entre páginas
@@ -652,12 +710,12 @@ export default function ReaderView({
                 </div>
                 <button
                   onClick={() => onUpdateSettings({ gap: !settings.gap })}
-                  className={`w-11 h-6 rounded-full transition relative ${
+                  className={`w-12 h-7 rounded-full transition relative shrink-0 ${
                     settings.gap ? 'bg-rose-600' : 'bg-obsidian-700'
                   }`}
                 >
                   <span
-                    className={`absolute top-1 w-4 h-4 rounded-full bg-white transition-all ${
+                    className={`absolute top-1 w-5 h-5 rounded-full bg-white transition-all ${
                       settings.gap ? 'left-6' : 'left-1'
                     }`}
                   />
@@ -666,7 +724,7 @@ export default function ReaderView({
             )}
 
             {/* Background color */}
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               <label className="text-xs font-bold uppercase tracking-wider text-zinc-400">
                 Fondo del visor
               </label>
@@ -679,7 +737,7 @@ export default function ReaderView({
                   <button
                     key={opt.id}
                     onClick={() => onUpdateSettings({ bg: opt.id })}
-                    className={`flex flex-col items-center gap-1.5 p-2.5 rounded-xl border text-xs font-semibold transition ${
+                    className={`flex flex-col items-center gap-1.5 p-3 rounded-xl border text-xs font-semibold transition ${
                       settings.bg === opt.id
                         ? 'bg-rose-500/15 border-rose-500 text-white'
                         : 'bg-obsidian-800/70 border-white/5 text-zinc-300 hover:border-white/15'
@@ -706,7 +764,7 @@ export default function ReaderView({
                     onChangeChapter(Number(e.target.value), 0);
                     setShowSettings(false);
                   }}
-                  className="w-full px-3 py-2.5 rounded-xl bg-obsidian-800 border border-white/10 text-sm text-zinc-100"
+                  className="w-full px-3 py-3 rounded-xl bg-obsidian-800 border border-white/10 text-sm text-zinc-100"
                 >
                   {manga.chapters.map((ch, idx) => (
                     <option key={ch.id} value={idx}>

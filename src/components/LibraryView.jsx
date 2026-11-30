@@ -85,18 +85,18 @@ export default function LibraryView({
       )}
 
       {/* Top Navigation */}
-      <header className="sticky top-0 z-30 bg-obsidian-950/80 backdrop-blur-xl border-b border-white/5">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-rose-500 to-rose-700 flex items-center justify-center shadow-lg shadow-rose-500/25">
+      <header className="sticky top-0 z-30 bg-obsidian-950/90 backdrop-blur-xl border-b border-white/5 safe-pt">
+        <div className="max-w-6xl mx-auto px-3.5 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5 sm:gap-3">
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-rose-500 to-rose-700 flex items-center justify-center shadow-lg shadow-rose-500/25 shrink-0">
               <BookOpen className="w-5 h-5 text-white" />
             </div>
             <div>
-              <h1 className="text-lg font-extrabold tracking-tight leading-none">
-                Koma<span className="text-rose-500">Reader</span>
+              <h1 className="text-base sm:text-lg font-extrabold tracking-tight leading-none">
+                Pushito <span className="text-rose-500">Manga</span>
               </h1>
-              <p className="text-[11px] text-zinc-400 font-medium">
-                Visor de Manga • ES
+              <p className="text-[11px] text-zinc-400 font-medium mt-0.5">
+                Lector en Español
               </p>
             </div>
           </div>
@@ -118,14 +118,14 @@ export default function LibraryView({
             <button
               onClick={() => fileInputRef.current?.click()}
               disabled={loadingLocal}
-              className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-white/10 text-xs sm:text-sm font-semibold text-zinc-100 transition-all active:scale-95 disabled:opacity-50"
+              className="flex items-center gap-2 px-3 sm:px-3.5 py-2 min-h-[40px] rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-white/10 text-xs sm:text-sm font-semibold text-zinc-100 transition-all active:scale-95 disabled:opacity-50"
             >
               <Upload className="w-4 h-4 text-rose-400" />
               <span className="hidden sm:inline">
                 {loadingLocal ? 'Cargando...' : 'Abrir .CBZ / Imágenes'}
               </span>
               <span className="sm:hidden">
-                {loadingLocal ? '...' : 'Local'}
+                {loadingLocal ? '...' : 'Abrir .CBZ'}
               </span>
             </button>
           </div>

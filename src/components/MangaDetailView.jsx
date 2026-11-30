@@ -36,7 +36,7 @@ export default function MangaDetailView({
   return (
     <div className="min-h-screen bg-obsidian-950 text-zinc-100 pb-20">
       {/* Blurred Hero Backdrop */}
-      <div className="relative overflow-hidden border-b border-white/5">
+      <div className="relative overflow-hidden border-b border-white/5 safe-pt">
         {manga.cover && (
           <div
             className="absolute inset-0 bg-cover bg-center opacity-20 blur-2xl scale-110 pointer-events-none"
@@ -45,13 +45,13 @@ export default function MangaDetailView({
         )}
         <div className="absolute inset-0 bg-gradient-to-b from-obsidian-950/60 via-obsidian-950/85 to-obsidian-950 pointer-events-none" />
 
-        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 pt-5 pb-10">
+        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 pt-4 pb-8 sm:pb-10">
           <button
             onClick={onBack}
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-obsidian-900/80 hover:bg-obsidian-800 border border-white/10 text-sm font-semibold text-zinc-200 transition mb-6"
+            className="inline-flex items-center gap-2 px-3.5 py-2.5 min-h-[42px] rounded-xl bg-obsidian-900/80 hover:bg-obsidian-800 border border-white/10 text-sm font-semibold text-zinc-200 transition active:scale-95 mb-5"
           >
             <ArrowLeft className="w-4 h-4" />
-            Volver a la biblioteca
+            Biblioteca
           </button>
 
           <div className="flex flex-col sm:flex-row gap-6 sm:gap-8 items-start">

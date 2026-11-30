@@ -19,8 +19,8 @@
   <rect x="36" y="36" width="528" height="828" fill="none" stroke="#2e2e3d" stroke-width="3" rx="12"/>
   <rect x="64" y="84" width="160" height="36" rx="18" fill="url(#accent)"/>
   <text x="144" y="108" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">ESPAÑOL</text>
-  <text x="64" y="240" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#ffffff">KOMA</text>
-  <text x="64" y="305" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#f43f5e">READER</text>
+  <text x="64" y="240" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#ffffff">PUSHITO</text>
+  <text x="64" y="305" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#f43f5e">MANGA</text>
   <text x="64" y="360" font-family="Inter, sans-serif" font-size="22" font-weight="500" fill="#a1a1aa">Guía rápida del visor de manga</text>
   <g transform="translate(64, 440)">
     <rect width="472" height="240" rx="16" fill="#181824" stroke="#2d2d3f" stroke-width="2"/>

@@ -1,6 +1,6 @@
-# KomaReader — Visor de Manga en Español
+# Pushito Manga — Lector de Manga en Español
 
-Aplicación web estática diseñada para leer manga cómodamente desde cualquier país (sin bloqueos regionales), alojada gratis en **GitHub Pages**.
+Aplicación web estática optimizada para móvil y diseñada para leer manga cómodamente desde cualquier país (sin bloqueos regionales), alojada gratis en **GitHub Pages**.
 
 ## Características
 - **3 modos de lectura:** Cascada / Webtoon (ideal móvil), Manga tradicional (Derecha → Izquierda) y Cómic (Izquierda → Derecha).
