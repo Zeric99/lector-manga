@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:02:25.140Z",
+  "generatedAt": "2026-12-03T21:05:12.341Z",
   "totalMangas": 2,
   "mangas": [
     {
@@ -14,13 +14,261 @@
       "status": "Finalizado",
       "language": "Español",
       "cover": "mangas/onani-master-kurosawa/cover.webp",
-      "chapterCount": 1,
+      "chapterCount": 32,
       "chapters": [
         {
           "id": "Capítulo 01",
           "title": "Capítulo 01",
           "type": "archive",
           "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2001.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 02",
+          "title": "Capítulo 02",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2002.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 03",
+          "title": "Capítulo 03",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2003.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 04",
+          "title": "Capítulo 04",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2004.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 05",
+          "title": "Capítulo 05",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2005.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 06",
+          "title": "Capítulo 06",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2006.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 07",
+          "title": "Capítulo 07",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2007.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 08",
+          "title": "Capítulo 08",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2008.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 09",
+          "title": "Capítulo 09",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2009.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 10",
+          "title": "Capítulo 10",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2010.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 11",
+          "title": "Capítulo 11",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2011.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 12",
+          "title": "Capítulo 12",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2012.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 13",
+          "title": "Capítulo 13",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2013.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 14",
+          "title": "Capítulo 14",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2014.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 15",
+          "title": "Capítulo 15",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2015.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 16",
+          "title": "Capítulo 16",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2016.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 17",
+          "title": "Capítulo 17",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2017.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 18",
+          "title": "Capítulo 18",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2018.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 19",
+          "title": "Capítulo 19",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2019.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 20",
+          "title": "Capítulo 20",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2020.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 21",
+          "title": "Capítulo 21",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2021.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 22",
+          "title": "Capítulo 22",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2022.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 23",
+          "title": "Capítulo 23",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2023.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 24",
+          "title": "Capítulo 24",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2024.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 25",
+          "title": "Capítulo 25",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2025.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 26",
+          "title": "Capítulo 26",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2026.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 27",
+          "title": "Capítulo 27",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2027.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 28",
+          "title": "Capítulo 28",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2028.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 29",
+          "title": "Capítulo 29",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2029.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 30",
+          "title": "Capítulo 30",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2030.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 31",
+          "title": "Capítulo 31",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2031.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 31.5",
+          "title": "Capítulo 31.5",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2031.5.cbz",
           "pageCount": null,
           "pages": []
         }
