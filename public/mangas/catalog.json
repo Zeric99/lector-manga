@@ -1,7 +1,31 @@
 {
-  "generatedAt": "2026-11-30T18:01:32.025Z",
-  "totalMangas": 1,
+  "generatedAt": "2026-12-03T21:02:25.140Z",
+  "totalMangas": 2,
   "mangas": [
+    {
+      "id": "onani-master-kurosawa",
+      "title": "Onani Master Kurosawa",
+      "author": "Katsura Ise y Takuma Yokota",
+      "description": "Un estudiante solitario se enfrenta a las consecuencias de sus actos tras verse envuelto en un plan de venganza.",
+      "genres": [
+        "Drama",
+        "Psicológico"
+      ],
+      "status": "Finalizado",
+      "language": "Español",
+      "cover": "mangas/onani-master-kurosawa/cover.webp",
+      "chapterCount": 1,
+      "chapters": [
+        {
+          "id": "Capítulo 01",
+          "title": "Capítulo 01",
+          "type": "archive",
+          "archiveUrl": "mangas/onani-master-kurosawa/Cap%C3%ADtulo%2001.cbz",
+          "pageCount": null,
+          "pages": []
+        }
+      ]
+    },
     {
       "id": "one-piece",
       "title": "One Piece",
