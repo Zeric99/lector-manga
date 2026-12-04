@@ -1,0 +1,35 @@
+{
+  "author": "Yasuhisa Hara",
+  "remoteArchives": [
+    "Capítulo 001.cbz",
+    "Capítulo 002.cbz",
+    "Capítulo 003.cbz",
+    "Capítulo 004.cbz",
+    "Capítulo 005.cbz",
+    "Capítulo 006.cbz",
+    "Capítulo 007.cbz",
+    "Capítulo 008.cbz",
+    "Capítulo 009.cbz",
+    "Capítulo 010.cbz",
+    "Capítulo 011.cbz",
+    "Capítulo 012.cbz",
+    "Capítulo 013.cbz",
+    "Capítulo 014.cbz",
+    "Capítulo 015.cbz",
+    "Capítulo 016.cbz",
+    "Capítulo 017.cbz",
+    "Capítulo 018.cbz",
+    "Capítulo 019.cbz",
+    "Capítulo 020.cbz"
+  ],
+  "status": "En curso",
+  "description": "En la China de los Reinos Combatientes, un joven llamado Xin sueña con convertirse en un gran general.",
+  "genres": [
+    "Histórico",
+    "Acción",
+    "Aventura"
+  ],
+  "title": "Kingdom",
+  "remoteArchiveBase": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/",
+  "language": "Español"
+}
