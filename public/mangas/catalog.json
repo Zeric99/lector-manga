@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:43:06.050Z",
+  "generatedAt": "2026-12-04T05:55:16.467Z",
   "totalMangas": 4,
   "mangas": [
     {
@@ -15,13 +15,13 @@
       "status": "En curso",
       "language": "Español",
       "cover": "mangas/kingdom/cover.jpg",
-      "chapterCount": 20,
+      "chapterCount": 60,
       "chapters": [
         {
           "id": "Capítulo 001",
           "title": "Capítulo 001",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20001.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20001.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -29,7 +29,7 @@
           "id": "Capítulo 002",
           "title": "Capítulo 002",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20002.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20002.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -37,7 +37,7 @@
           "id": "Capítulo 003",
           "title": "Capítulo 003",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20003.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20003.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -45,7 +45,7 @@
           "id": "Capítulo 004",
           "title": "Capítulo 004",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20004.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20004.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -53,7 +53,7 @@
           "id": "Capítulo 005",
           "title": "Capítulo 005",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20005.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20005.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -61,7 +61,7 @@
           "id": "Capítulo 006",
           "title": "Capítulo 006",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20006.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20006.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -69,7 +69,7 @@
           "id": "Capítulo 007",
           "title": "Capítulo 007",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20007.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20007.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -77,7 +77,7 @@
           "id": "Capítulo 008",
           "title": "Capítulo 008",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20008.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20008.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -85,7 +85,7 @@
           "id": "Capítulo 009",
           "title": "Capítulo 009",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20009.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20009.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -93,7 +93,7 @@
           "id": "Capítulo 010",
           "title": "Capítulo 010",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20010.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20010.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -101,7 +101,7 @@
           "id": "Capítulo 011",
           "title": "Capítulo 011",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20011.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20011.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -109,7 +109,7 @@
           "id": "Capítulo 012",
           "title": "Capítulo 012",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20012.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20012.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -117,7 +117,7 @@
           "id": "Capítulo 013",
           "title": "Capítulo 013",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20013.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20013.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -125,7 +125,7 @@
           "id": "Capítulo 014",
           "title": "Capítulo 014",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20014.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20014.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -133,7 +133,7 @@
           "id": "Capítulo 015",
           "title": "Capítulo 015",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20015.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20015.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -141,7 +141,7 @@
           "id": "Capítulo 016",
           "title": "Capítulo 016",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20016.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20016.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -149,7 +149,7 @@
           "id": "Capítulo 017",
           "title": "Capítulo 017",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20017.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20017.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -157,7 +157,7 @@
           "id": "Capítulo 018",
           "title": "Capítulo 018",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20018.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20018.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -165,7 +165,7 @@
           "id": "Capítulo 019",
           "title": "Capítulo 019",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20019.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20019.cbz",
           "pageCount": null,
           "pages": []
         },
@@ -173,11 +173,332 @@
           "id": "Capítulo 020",
           "title": "Capítulo 020",
           "type": "archive",
-          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/8507af17ce006ead5f2a6e42f1bb74718246cb18/kingdom/Cap%C3%ADtulo%20020.cbz",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20020.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 021",
+          "title": "Capítulo 021",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20021.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 022",
+          "title": "Capítulo 022",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20022.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 023",
+          "title": "Capítulo 023",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20023.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 024",
+          "title": "Capítulo 024",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20024.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 025",
+          "title": "Capítulo 025",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20025.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 026",
+          "title": "Capítulo 026",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20026.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 027",
+          "title": "Capítulo 027",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20027.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 028",
+          "title": "Capítulo 028",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20028.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 029",
+          "title": "Capítulo 029",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20029.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 030",
+          "title": "Capítulo 030",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20030.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 031",
+          "title": "Capítulo 031",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20031.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 032",
+          "title": "Capítulo 032",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20032.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 033",
+          "title": "Capítulo 033",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20033.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 034",
+          "title": "Capítulo 034",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20034.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 035",
+          "title": "Capítulo 035",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20035.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 036",
+          "title": "Capítulo 036",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20036.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 037",
+          "title": "Capítulo 037",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20037.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 038",
+          "title": "Capítulo 038",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20038.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 039",
+          "title": "Capítulo 039",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20039.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 040",
+          "title": "Capítulo 040",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20040.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 041",
+          "title": "Capítulo 041",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20041.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 042",
+          "title": "Capítulo 042",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20042.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 043",
+          "title": "Capítulo 043",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20043.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 044",
+          "title": "Capítulo 044",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20044.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 045",
+          "title": "Capítulo 045",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20045.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 046",
+          "title": "Capítulo 046",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20046.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 047",
+          "title": "Capítulo 047",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20047.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 048",
+          "title": "Capítulo 048",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20048.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 049",
+          "title": "Capítulo 049",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20049.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 050",
+          "title": "Capítulo 050",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20050.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 051",
+          "title": "Capítulo 051",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20051.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 052",
+          "title": "Capítulo 052",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20052.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 053",
+          "title": "Capítulo 053",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20053.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 054",
+          "title": "Capítulo 054",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20054.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 055",
+          "title": "Capítulo 055",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20055.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 056",
+          "title": "Capítulo 056",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20056.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 057",
+          "title": "Capítulo 057",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20057.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 058",
+          "title": "Capítulo 058",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20058.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 059",
+          "title": "Capítulo 059",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20059.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 060",
+          "title": "Capítulo 060",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/13495190c67e286d404694a992dfe9cbbaad9d33/kingdom/Cap%C3%ADtulo%20060.cbz",
           "pageCount": null,
           "pages": []
         }
-      ]
+      ],
+      "chapterFeed": "https://raw.githubusercontent.com/Zeric99/lector-manga/kingdom-archivos/kingdom/chapters.json"
     },
     {
       "id": "onani-master-kurosawa",

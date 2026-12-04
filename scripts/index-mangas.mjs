@@ -154,6 +154,7 @@ function scanMangas() {
       cover: coverUrl,
       chapterCount: chapters.length,
       chapters,
+      ...(meta.chapterFeed ? { chapterFeed: meta.chapterFeed } : {}),
     });
   }
 

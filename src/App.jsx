@@ -12,6 +12,7 @@ import {
   toggleFavoriteManga,
 } from './utils/storage';
 import { loadLocalFilesAsManga } from './utils/archiveLoader';
+import { updateSequentialChapters } from './utils/chapterFeed';
 
 export default function App() {
   const [mangas, setMangas] = useState([]);
@@ -36,7 +37,8 @@ export default function App() {
         const res = await fetch('./mangas/catalog.json', { cache: 'no-cache' });
         if (res.ok) {
           const data = await res.json();
-          setMangas(Array.isArray(data.mangas) ? data.mangas : []);
+          const entries = Array.isArray(data.mangas) ? data.mangas : [];
+          setMangas(await Promise.all(entries.map(updateSequentialChapters)));
         }
       } catch (err) {
         console.error('Error cargando catalog.json:', err);
