@@ -105,6 +105,31 @@ function scanMangas() {
       }
     }
 
+    if (meta.remoteArchiveBase && Array.isArray(meta.remoteArchives)) {
+      const archiveBase = new URL(meta.remoteArchiveBase);
+      if (archiveBase.protocol !== 'https:' || !archiveBase.pathname.endsWith('/')) {
+        throw new Error(`La URL de archivos de ${mangaSlug} debe usar HTTPS y terminar en /.`);
+      }
+
+      const chapterIds = new Set(chapters.map((chapter) => chapter.id));
+      for (const filename of meta.remoteArchives) {
+        if (typeof filename !== 'string' || /[\\/]/.test(filename) || !isArchive(filename)) {
+          throw new Error(`Archivo de capítulo inválido en ${mangaSlug}.`);
+        }
+        const id = filename.replace(/\.(cbz|zip)$/i, '');
+        if (chapterIds.has(id)) continue;
+        chapterIds.add(id);
+        chapters.push({
+          id,
+          title: prettifyName(id),
+          type: 'archive',
+          archiveUrl: new URL(encodeURIComponent(filename), archiveBase).href,
+          pageCount: null,
+          pages: [],
+        });
+      }
+    }
+
     // Sort chapters naturally
     chapters.sort((a, b) => naturalCollator.compare(a.id, b.id));
 

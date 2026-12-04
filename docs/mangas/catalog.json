@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T21:09:45.623Z",
-  "totalMangas": 2,
+  "generatedAt": "2026-12-04T01:28:31.540Z",
+  "totalMangas": 3,
   "mangas": [
     {
       "id": "onani-master-kurosawa",
@@ -3068,6 +3068,2639 @@
             "mangas/one-piece/Cap%C3%ADtulo%201200/019.webp",
             "mangas/one-piece/Cap%C3%ADtulo%201200/020.webp"
           ]
+        }
+      ]
+    },
+    {
+      "id": "vagabond",
+      "title": "Vagabond",
+      "author": "Takehiko Inoue",
+      "description": "Tras la batalla de Sekigahara, un joven fugitivo emprende el camino que lo convertirá en el espadachín Miyamoto Musashi.",
+      "genres": [
+        "Histórico",
+        "Acción",
+        "Drama"
+      ],
+      "status": "En pausa",
+      "language": "Español",
+      "cover": "mangas/vagabond/cover.jpg",
+      "chapterCount": 327,
+      "chapters": [
+        {
+          "id": "Capítulo 001",
+          "title": "Capítulo 001",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20001.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 002",
+          "title": "Capítulo 002",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20002.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 003",
+          "title": "Capítulo 003",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20003.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 004",
+          "title": "Capítulo 004",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20004.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 005",
+          "title": "Capítulo 005",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20005.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 006",
+          "title": "Capítulo 006",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20006.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 007",
+          "title": "Capítulo 007",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20007.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 008",
+          "title": "Capítulo 008",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20008.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 009",
+          "title": "Capítulo 009",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20009.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 010",
+          "title": "Capítulo 010",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20010.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 011",
+          "title": "Capítulo 011",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20011.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 012",
+          "title": "Capítulo 012",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20012.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 013",
+          "title": "Capítulo 013",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20013.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 014",
+          "title": "Capítulo 014",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20014.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 015",
+          "title": "Capítulo 015",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20015.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 016",
+          "title": "Capítulo 016",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20016.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 017",
+          "title": "Capítulo 017",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20017.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 018",
+          "title": "Capítulo 018",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20018.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 019",
+          "title": "Capítulo 019",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20019.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 020",
+          "title": "Capítulo 020",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20020.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 021",
+          "title": "Capítulo 021",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20021.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 022",
+          "title": "Capítulo 022",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20022.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 023",
+          "title": "Capítulo 023",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20023.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 024",
+          "title": "Capítulo 024",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20024.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 025",
+          "title": "Capítulo 025",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20025.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 026",
+          "title": "Capítulo 026",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20026.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 027",
+          "title": "Capítulo 027",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20027.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 028",
+          "title": "Capítulo 028",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20028.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 029",
+          "title": "Capítulo 029",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20029.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 030",
+          "title": "Capítulo 030",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20030.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 031",
+          "title": "Capítulo 031",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20031.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 032",
+          "title": "Capítulo 032",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20032.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 033",
+          "title": "Capítulo 033",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20033.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 034",
+          "title": "Capítulo 034",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20034.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 035",
+          "title": "Capítulo 035",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20035.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 036",
+          "title": "Capítulo 036",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20036.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 037",
+          "title": "Capítulo 037",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20037.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 038",
+          "title": "Capítulo 038",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20038.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 039",
+          "title": "Capítulo 039",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20039.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 040",
+          "title": "Capítulo 040",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20040.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 041",
+          "title": "Capítulo 041",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20041.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 042",
+          "title": "Capítulo 042",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20042.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 043",
+          "title": "Capítulo 043",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20043.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 044",
+          "title": "Capítulo 044",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20044.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 045",
+          "title": "Capítulo 045",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20045.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 046",
+          "title": "Capítulo 046",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20046.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 047",
+          "title": "Capítulo 047",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20047.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 048",
+          "title": "Capítulo 048",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20048.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 049",
+          "title": "Capítulo 049",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20049.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 050",
+          "title": "Capítulo 050",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20050.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 051",
+          "title": "Capítulo 051",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20051.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 052",
+          "title": "Capítulo 052",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20052.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 053",
+          "title": "Capítulo 053",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20053.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 054",
+          "title": "Capítulo 054",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20054.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 055",
+          "title": "Capítulo 055",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20055.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 056",
+          "title": "Capítulo 056",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20056.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 057",
+          "title": "Capítulo 057",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20057.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 058",
+          "title": "Capítulo 058",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20058.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 059",
+          "title": "Capítulo 059",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20059.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 060",
+          "title": "Capítulo 060",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20060.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 061",
+          "title": "Capítulo 061",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20061.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 062",
+          "title": "Capítulo 062",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20062.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 063",
+          "title": "Capítulo 063",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20063.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 064",
+          "title": "Capítulo 064",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20064.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 065",
+          "title": "Capítulo 065",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20065.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 066",
+          "title": "Capítulo 066",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20066.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 067",
+          "title": "Capítulo 067",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20067.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 068",
+          "title": "Capítulo 068",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20068.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 069",
+          "title": "Capítulo 069",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20069.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 070",
+          "title": "Capítulo 070",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20070.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 071",
+          "title": "Capítulo 071",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20071.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 072",
+          "title": "Capítulo 072",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20072.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 073",
+          "title": "Capítulo 073",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20073.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 074",
+          "title": "Capítulo 074",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20074.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 075",
+          "title": "Capítulo 075",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20075.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 076",
+          "title": "Capítulo 076",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20076.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 077",
+          "title": "Capítulo 077",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20077.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 078",
+          "title": "Capítulo 078",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20078.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 079",
+          "title": "Capítulo 079",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20079.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 080",
+          "title": "Capítulo 080",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20080.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 081",
+          "title": "Capítulo 081",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20081.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 082",
+          "title": "Capítulo 082",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20082.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 083",
+          "title": "Capítulo 083",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20083.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 084",
+          "title": "Capítulo 084",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20084.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 085",
+          "title": "Capítulo 085",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20085.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 086",
+          "title": "Capítulo 086",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20086.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 087",
+          "title": "Capítulo 087",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20087.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 088",
+          "title": "Capítulo 088",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20088.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 089",
+          "title": "Capítulo 089",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20089.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 090",
+          "title": "Capítulo 090",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20090.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 091",
+          "title": "Capítulo 091",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20091.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 092",
+          "title": "Capítulo 092",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20092.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 093",
+          "title": "Capítulo 093",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20093.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 094",
+          "title": "Capítulo 094",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20094.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 095",
+          "title": "Capítulo 095",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20095.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 096",
+          "title": "Capítulo 096",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20096.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 097",
+          "title": "Capítulo 097",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20097.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 098",
+          "title": "Capítulo 098",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20098.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 099",
+          "title": "Capítulo 099",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20099.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 100",
+          "title": "Capítulo 100",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20100.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 101",
+          "title": "Capítulo 101",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20101.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 102",
+          "title": "Capítulo 102",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20102.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 103",
+          "title": "Capítulo 103",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20103.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 104",
+          "title": "Capítulo 104",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20104.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 105",
+          "title": "Capítulo 105",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20105.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 106",
+          "title": "Capítulo 106",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20106.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 107",
+          "title": "Capítulo 107",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20107.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 108",
+          "title": "Capítulo 108",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20108.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 109",
+          "title": "Capítulo 109",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20109.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 110",
+          "title": "Capítulo 110",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20110.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 111",
+          "title": "Capítulo 111",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20111.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 112",
+          "title": "Capítulo 112",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20112.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 113",
+          "title": "Capítulo 113",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20113.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 114",
+          "title": "Capítulo 114",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20114.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 115",
+          "title": "Capítulo 115",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20115.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 116",
+          "title": "Capítulo 116",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20116.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 117",
+          "title": "Capítulo 117",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20117.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 118",
+          "title": "Capítulo 118",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20118.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 119",
+          "title": "Capítulo 119",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20119.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 120",
+          "title": "Capítulo 120",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20120.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 121",
+          "title": "Capítulo 121",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20121.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 122",
+          "title": "Capítulo 122",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20122.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 123",
+          "title": "Capítulo 123",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20123.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 124",
+          "title": "Capítulo 124",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20124.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 125",
+          "title": "Capítulo 125",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20125.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 126",
+          "title": "Capítulo 126",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20126.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 127",
+          "title": "Capítulo 127",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20127.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 128",
+          "title": "Capítulo 128",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20128.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 129",
+          "title": "Capítulo 129",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20129.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 130",
+          "title": "Capítulo 130",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20130.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 131",
+          "title": "Capítulo 131",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20131.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 132",
+          "title": "Capítulo 132",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20132.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 133",
+          "title": "Capítulo 133",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20133.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 134",
+          "title": "Capítulo 134",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20134.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 135",
+          "title": "Capítulo 135",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20135.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 136",
+          "title": "Capítulo 136",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20136.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 137",
+          "title": "Capítulo 137",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20137.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 138",
+          "title": "Capítulo 138",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20138.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 139",
+          "title": "Capítulo 139",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20139.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 140",
+          "title": "Capítulo 140",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20140.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 141",
+          "title": "Capítulo 141",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20141.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 142",
+          "title": "Capítulo 142",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20142.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 143",
+          "title": "Capítulo 143",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20143.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 144",
+          "title": "Capítulo 144",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20144.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 145",
+          "title": "Capítulo 145",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20145.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 146",
+          "title": "Capítulo 146",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20146.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 147",
+          "title": "Capítulo 147",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20147.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 148",
+          "title": "Capítulo 148",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20148.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 149",
+          "title": "Capítulo 149",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20149.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 150",
+          "title": "Capítulo 150",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20150.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 151",
+          "title": "Capítulo 151",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20151.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 152",
+          "title": "Capítulo 152",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20152.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 153",
+          "title": "Capítulo 153",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20153.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 154",
+          "title": "Capítulo 154",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20154.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 155",
+          "title": "Capítulo 155",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20155.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 156",
+          "title": "Capítulo 156",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20156.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 157",
+          "title": "Capítulo 157",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20157.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 158",
+          "title": "Capítulo 158",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20158.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 159",
+          "title": "Capítulo 159",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20159.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 160",
+          "title": "Capítulo 160",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20160.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 161",
+          "title": "Capítulo 161",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20161.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 162",
+          "title": "Capítulo 162",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20162.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 163",
+          "title": "Capítulo 163",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20163.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 164",
+          "title": "Capítulo 164",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20164.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 165",
+          "title": "Capítulo 165",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20165.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 166",
+          "title": "Capítulo 166",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20166.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 167",
+          "title": "Capítulo 167",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20167.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 168",
+          "title": "Capítulo 168",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20168.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 169",
+          "title": "Capítulo 169",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20169.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 170",
+          "title": "Capítulo 170",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20170.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 171",
+          "title": "Capítulo 171",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20171.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 172",
+          "title": "Capítulo 172",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20172.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 173",
+          "title": "Capítulo 173",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20173.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 174",
+          "title": "Capítulo 174",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20174.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 175",
+          "title": "Capítulo 175",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20175.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 176",
+          "title": "Capítulo 176",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20176.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 177",
+          "title": "Capítulo 177",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20177.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 178",
+          "title": "Capítulo 178",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20178.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 179",
+          "title": "Capítulo 179",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20179.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 180",
+          "title": "Capítulo 180",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20180.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 181",
+          "title": "Capítulo 181",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20181.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 182",
+          "title": "Capítulo 182",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20182.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 183",
+          "title": "Capítulo 183",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20183.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 184",
+          "title": "Capítulo 184",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20184.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 185",
+          "title": "Capítulo 185",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20185.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 186",
+          "title": "Capítulo 186",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20186.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 187",
+          "title": "Capítulo 187",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20187.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 188",
+          "title": "Capítulo 188",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20188.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 189",
+          "title": "Capítulo 189",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20189.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 190",
+          "title": "Capítulo 190",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20190.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 191",
+          "title": "Capítulo 191",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20191.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 192",
+          "title": "Capítulo 192",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20192.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 193",
+          "title": "Capítulo 193",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20193.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 194",
+          "title": "Capítulo 194",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20194.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 195",
+          "title": "Capítulo 195",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20195.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 196",
+          "title": "Capítulo 196",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20196.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 197",
+          "title": "Capítulo 197",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20197.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 198",
+          "title": "Capítulo 198",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20198.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 199",
+          "title": "Capítulo 199",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20199.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 200",
+          "title": "Capítulo 200",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20200.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 201",
+          "title": "Capítulo 201",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20201.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 202",
+          "title": "Capítulo 202",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20202.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 203",
+          "title": "Capítulo 203",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20203.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 204",
+          "title": "Capítulo 204",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20204.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 205",
+          "title": "Capítulo 205",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20205.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 206",
+          "title": "Capítulo 206",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20206.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 207",
+          "title": "Capítulo 207",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20207.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 208",
+          "title": "Capítulo 208",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20208.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 209",
+          "title": "Capítulo 209",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20209.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 210",
+          "title": "Capítulo 210",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20210.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 211",
+          "title": "Capítulo 211",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20211.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 212",
+          "title": "Capítulo 212",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20212.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 213",
+          "title": "Capítulo 213",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20213.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 214",
+          "title": "Capítulo 214",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20214.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 215",
+          "title": "Capítulo 215",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20215.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 216",
+          "title": "Capítulo 216",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20216.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 217",
+          "title": "Capítulo 217",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20217.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 218",
+          "title": "Capítulo 218",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20218.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 219",
+          "title": "Capítulo 219",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20219.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 220",
+          "title": "Capítulo 220",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20220.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 221",
+          "title": "Capítulo 221",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20221.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 222",
+          "title": "Capítulo 222",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20222.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 223",
+          "title": "Capítulo 223",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20223.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 224",
+          "title": "Capítulo 224",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20224.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 225",
+          "title": "Capítulo 225",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20225.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 226",
+          "title": "Capítulo 226",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20226.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 227",
+          "title": "Capítulo 227",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20227.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 228",
+          "title": "Capítulo 228",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20228.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 229",
+          "title": "Capítulo 229",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20229.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 230",
+          "title": "Capítulo 230",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20230.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 231",
+          "title": "Capítulo 231",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20231.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 232",
+          "title": "Capítulo 232",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20232.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 233",
+          "title": "Capítulo 233",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20233.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 234",
+          "title": "Capítulo 234",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20234.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 235",
+          "title": "Capítulo 235",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20235.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 236",
+          "title": "Capítulo 236",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20236.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 237",
+          "title": "Capítulo 237",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20237.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 238",
+          "title": "Capítulo 238",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20238.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 239",
+          "title": "Capítulo 239",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20239.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 240",
+          "title": "Capítulo 240",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20240.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 241",
+          "title": "Capítulo 241",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20241.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 242",
+          "title": "Capítulo 242",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20242.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 243",
+          "title": "Capítulo 243",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20243.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 244",
+          "title": "Capítulo 244",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20244.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 245",
+          "title": "Capítulo 245",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20245.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 246",
+          "title": "Capítulo 246",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20246.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 247",
+          "title": "Capítulo 247",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20247.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 248",
+          "title": "Capítulo 248",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20248.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 249",
+          "title": "Capítulo 249",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20249.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 250",
+          "title": "Capítulo 250",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20250.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 251",
+          "title": "Capítulo 251",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20251.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 252",
+          "title": "Capítulo 252",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20252.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 253",
+          "title": "Capítulo 253",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20253.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 254",
+          "title": "Capítulo 254",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20254.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 255",
+          "title": "Capítulo 255",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20255.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 256",
+          "title": "Capítulo 256",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20256.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 257",
+          "title": "Capítulo 257",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20257.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 258",
+          "title": "Capítulo 258",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20258.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 259",
+          "title": "Capítulo 259",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20259.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 260",
+          "title": "Capítulo 260",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20260.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 261",
+          "title": "Capítulo 261",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20261.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 262",
+          "title": "Capítulo 262",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20262.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 263",
+          "title": "Capítulo 263",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20263.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 264",
+          "title": "Capítulo 264",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20264.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 265",
+          "title": "Capítulo 265",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20265.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 266",
+          "title": "Capítulo 266",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20266.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 267",
+          "title": "Capítulo 267",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20267.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 268",
+          "title": "Capítulo 268",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20268.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 269",
+          "title": "Capítulo 269",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20269.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 270",
+          "title": "Capítulo 270",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20270.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 271",
+          "title": "Capítulo 271",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20271.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 272",
+          "title": "Capítulo 272",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20272.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 273",
+          "title": "Capítulo 273",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20273.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 274",
+          "title": "Capítulo 274",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20274.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 275",
+          "title": "Capítulo 275",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20275.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 276",
+          "title": "Capítulo 276",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20276.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 277",
+          "title": "Capítulo 277",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20277.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 278",
+          "title": "Capítulo 278",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20278.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 279",
+          "title": "Capítulo 279",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20279.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 280",
+          "title": "Capítulo 280",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20280.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 281",
+          "title": "Capítulo 281",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20281.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 282",
+          "title": "Capítulo 282",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20282.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 283",
+          "title": "Capítulo 283",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20283.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 284",
+          "title": "Capítulo 284",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20284.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 285",
+          "title": "Capítulo 285",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20285.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 286",
+          "title": "Capítulo 286",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20286.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 287",
+          "title": "Capítulo 287",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20287.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 288",
+          "title": "Capítulo 288",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20288.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 289",
+          "title": "Capítulo 289",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20289.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 290",
+          "title": "Capítulo 290",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20290.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 291",
+          "title": "Capítulo 291",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20291.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 292",
+          "title": "Capítulo 292",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20292.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 293",
+          "title": "Capítulo 293",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20293.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 294",
+          "title": "Capítulo 294",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20294.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 295",
+          "title": "Capítulo 295",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20295.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 296",
+          "title": "Capítulo 296",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20296.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 297",
+          "title": "Capítulo 297",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20297.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 298",
+          "title": "Capítulo 298",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20298.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 299",
+          "title": "Capítulo 299",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20299.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 300",
+          "title": "Capítulo 300",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20300.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 301",
+          "title": "Capítulo 301",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20301.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 302",
+          "title": "Capítulo 302",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20302.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 303",
+          "title": "Capítulo 303",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20303.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 304",
+          "title": "Capítulo 304",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20304.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 305",
+          "title": "Capítulo 305",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20305.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 306",
+          "title": "Capítulo 306",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20306.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 307",
+          "title": "Capítulo 307",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20307.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 308",
+          "title": "Capítulo 308",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20308.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 309",
+          "title": "Capítulo 309",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20309.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 310",
+          "title": "Capítulo 310",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20310.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 311",
+          "title": "Capítulo 311",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20311.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 312",
+          "title": "Capítulo 312",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20312.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 313",
+          "title": "Capítulo 313",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20313.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 314",
+          "title": "Capítulo 314",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20314.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 315",
+          "title": "Capítulo 315",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20315.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 316",
+          "title": "Capítulo 316",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20316.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 317",
+          "title": "Capítulo 317",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20317.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 318",
+          "title": "Capítulo 318",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20318.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 319",
+          "title": "Capítulo 319",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20319.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 320",
+          "title": "Capítulo 320",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20320.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 321",
+          "title": "Capítulo 321",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20321.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 322",
+          "title": "Capítulo 322",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20322.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 323",
+          "title": "Capítulo 323",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20323.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 324",
+          "title": "Capítulo 324",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20324.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 325",
+          "title": "Capítulo 325",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20325.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 326",
+          "title": "Capítulo 326",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20326.cbz",
+          "pageCount": null,
+          "pages": []
+        },
+        {
+          "id": "Capítulo 327",
+          "title": "Capítulo 327",
+          "type": "archive",
+          "archiveUrl": "https://raw.githubusercontent.com/Zeric99/lector-manga/f48fb1ffff6322b4774d063392ac5c863db3ce89/vagabond/Cap%C3%ADtulo%20327.cbz",
+          "pageCount": null,
+          "pages": []
         }
       ]
     }
